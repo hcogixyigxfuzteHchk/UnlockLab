@@ -4,10 +4,12 @@
 
 官网：https://api.alibabanext.us.ci
 
+> 软件待重新发布，旧版已下架，暂时无法下载。
+
 | 版本 | 适用芯片 | 下载 |
 | --- | --- | --- |
-| UnlockLab MediaTek（天玑版，约 58 MB） | 联发科天玑 | [直链下载](https://gh-proxy.com/https://github.com/hcogixyigxfuzteHchk/UnlockLab/releases/download/v2.6.6/UnlockLab-MediaTek.apk) |
-| UnlockLab Qualcomm（骁龙版，约 70 MB） | 高通骁龙 | [直链下载](https://gh-proxy.com/https://github.com/hcogixyigxfuzteHchk/UnlockLab/releases/download/v2.6.6/UnlockLab-Snapdragon.apk) |
+| UnlockLab MediaTek（天玑版，约 58 MB） | 联发科天玑 | 待发布 |
+| UnlockLab Qualcomm（骁龙版，约 70 MB） | 高通骁龙 | 待发布 |
 
 > 按芯片选版本，选错版本、选错机型都有变砖风险。装过旧版的，先卸载旧版再装（签名已更换，不能覆盖安装）。安装后 APP 名为 UnlockLab MT（天玑版）/ UnlockLab QC（骁龙版）。
 
