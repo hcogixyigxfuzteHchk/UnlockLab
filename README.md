@@ -6,15 +6,10 @@
 
 | 版本 | 适用芯片 | 下载 |
 | --- | --- | --- |
-| UnlockLab MediaTek（天玑版，约 58 MB） | 联发科天玑 | [Releases 下载](https://github.com/hcogixyigxfuzteHchk/UnlockLab/releases/latest) |
-| UnlockLab Snapdragon（骁龙版，约 69 MB） | 高通骁龙 | [Releases 下载](https://github.com/hcogixyigxfuzteHchk/UnlockLab/releases/latest) |
+| UnlockLab MediaTek（天玑版，约 58 MB） | 联发科天玑 | [直链下载](https://gh-proxy.com/https://github.com/hcogixyigxfuzteHchk/UnlockLab/releases/download/v2.6.6/UnlockLab-MediaTek.apk) |
+| UnlockLab Qualcomm（骁龙版，约 70 MB） | 高通骁龙 | [直链下载](https://gh-proxy.com/https://github.com/hcogixyigxfuzteHchk/UnlockLab/releases/download/v2.6.6/UnlockLab-Snapdragon.apk) |
 
-> 按芯片选版本，选错版本、选错机型都有变砖风险。装过旧版的，先卸载旧版再装（签名已更换，不能覆盖安装）。
-
-<p>
-<img src="https://alibabanext.us.ci/icon-mediatek.png" width="120" alt="UnlockLab MediaTek 图标">
-<img src="https://alibabanext.us.ci/icon-snapdragon.png" width="120" alt="UnlockLab Snapdragon 图标">
-</p>
+> 按芯片选版本，选错版本、选错机型都有变砖风险。装过旧版的，先卸载旧版再装（签名已更换，不能覆盖安装）。安装后 APP 名为 UnlockLab MT（天玑版）/ UnlockLab QC（骁龙版）。
 
 ## 两个版本的区别
 
@@ -28,7 +23,7 @@
 
 支持机型：红米 K60 至尊版、K70E、K70 至尊版、K80 至尊版、Turbo 4、Turbo 5、Turbo 5 Max、红米平板 K Pad、K Pad 2、小米 17T Pro。
 
-### UnlockLab Snapdragon（骁龙版）
+### UnlockLab Qualcomm（骁龙版）
 
 适用于骁龙机型。刷入补丁 ABL + 补丁 GPT + boot 镜像触发解锁，带伪回锁。
 
@@ -63,9 +58,13 @@
 
 ## 校验
 
-v1.0.0 两个 APK 的 SHA-256：
+v2.6.6 两个 APK 的 SHA-256：
 
 ```
-53879679ff60f6fcd83678a66bff2c6488c8db9e39e96774a6817272e04a8b6d  UnlockLab-MediaTek.apk
-a1cc4bd4483f5e82dcec394f79479fcdfadec12e7709e66aa2e4d0e50bd58a7d  UnlockLab-Snapdragon.apk
+7298089dedc2f03246a5944bc1782df6436c4a63dc9423047d126206dcc915f7  UnlockLab-MediaTek.apk
+69a5b6e495a86287019d7900f7277a9070be3246dcac51f5bb3d62e248b750bf  UnlockLab-Snapdragon.apk
 ```
+
+---
+
+本项目由零零制作 · 网站和GitHub为冬季搭建
