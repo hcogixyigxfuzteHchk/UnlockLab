@@ -2,7 +2,7 @@
 
 小米 / 红米手机 Bootloader 一键解锁工具。双机 OTG 两步完成，支持伪回锁，官方系统下有机会保数据解锁。
 
-官网：https://alibabanext.us.ci
+官网：https://api.alibabanext.us.ci
 
 | 版本 | 适用芯片 | 下载 |
 | --- | --- | --- |
