@@ -1,0 +1,26 @@
+name: Publish Release
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/release.yml"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download APKs
+        run: |
+          curl -fL -o UnlockLab-MediaTek.apk https://alibabanext.us.ci/downloads/UnlockLab-MediaTek.apk
+          curl -fL -o UnlockLab-Snapdragon.apk https://alibabanext.us.ci/downloads/UnlockLab-Snapdragon.apk
+          echo "7298089dedc2f03246a5944bc1782df6436c4a63dc9423047d126206dcc915f7  UnlockLab-MediaTek.apk" | sha256sum -c -
+          echo "69a5b6e495a86287019d7900f7277a9070be3246dcac51f5bb3d62e248b750bf  UnlockLab-Snapdragon.apk" | sha256sum -c -
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v2.6.6 UnlockLab-MediaTek.apk UnlockLab-Snapdragon.apk \
+            --repo "$GITHUB_REPOSITORY" \
+            --title "UnlockLab v2.6.6" \
+            --notes "UnlockLab 首个 GitHub 发布。天玑机型下 UnlockLab-MediaTek.apk（UnlockLab MT），骁龙机型下 UnlockLab-Snapdragon.apk（UnlockLab QC）。本项目由零零制作，网站和GitHub为冬季搭建。装过原版旧版先卸载再装。操作有变砖和清数据风险，先备份，详见 README。"
