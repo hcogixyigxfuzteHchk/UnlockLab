@@ -6,13 +6,13 @@
 
 *One-Click Bootloader Unlock Tool for Xiaomi / Redmi Devices*
 
-[![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white)](#)
-[![MediaTek](https://img.shields.io/badge/MediaTek-11%20Models-orange?style=flat-square)](#支持机型--supported-devices)
-[![Qualcomm](https://img.shields.io/badge/Qualcomm-37%20Models-blue?style=flat-square)](#支持机型--supported-devices)
-[![Status](https://img.shields.io/badge/Status-Coming%20Soon-lightgrey?style=flat-square)](#下载--download)
+![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+[![MediaTek](https://img.shields.io/badge/MediaTek-11%20Models-orange?style=flat-square)](#supported-devices)
+[![Qualcomm](https://img.shields.io/badge/Qualcomm-37%20Models-blue?style=flat-square)](#supported-devices)
+[![Status](https://img.shields.io/badge/Status-Coming%20Soon-lightgrey?style=flat-square)](#download)
 [![Website](https://img.shields.io/badge/Website-api.alibabanext.us.ci-8A2BE2?style=flat-square)](https://api.alibabanext.us.ci)
 
-[官网 Website](https://api.alibabanext.us.ci) · [QQ 聊天群](https://qun.qq.com/universal-share/share?ac=1&authKey=j16Pe1qFUN%2Bi%2BdSt7M%2Bc0wcbbLX6h%2BwLxYA%2B3Ez%2FpqTb4o58YJjJ1AOZbeewYByE&busi_data=eyJncm91cENvZGUiOiI1Mjg4MDYyNjgiLCJ0b2tlbiI6IjY3ODNtU0wzQXBNR1lqWTdwZzVtL0t4TktiU1ZWVVY5b3B6SFBGNUtyODUxWU5aRkY5TkpWdFRxWFBSS0ZxdGQiLCJ1aW4iOiIzNjM3MTQ3NjAzIn0%3D&data=mnjvrIUpZZl-60CtsTPJGScgZ-5k73BuIoghyOUz19nJKJbZuIoxgk6p5yHmR3H2AtB2cCBQFxbius2lG73Pew&svctype=4&tempid=h5_group_info) · [免责声明 Disclaimer](#免责声明--disclaimer)
+[官网 Website](https://api.alibabanext.us.ci) · [QQ 聊天群](https://qun.qq.com/universal-share/share?ac=1&authKey=j16Pe1qFUN%2Bi%2BdSt7M%2Bc0wcbbLX6h%2BwLxYA%2B3Ez%2FpqTb4o58YJjJ1AOZbeewYByE&busi_data=eyJncm91cENvZGUiOiI1Mjg4MDYyNjgiLCJ0b2tlbiI6IjY3ODNtU0wzQXBNR1lqWTdwZzVtL0t4TktiU1ZWVVY5b3B6SFBGNUtyODUxWU5aRkY5TkpWdFRxWFBSS0ZxdGQiLCJ1aW4iOiIzNjM3MTQ3NjAzIn0%3D&data=mnjvrIUpZZl-60CtsTPJGScgZ-5k73BuIoghyOUz19nJKJbZuIoxgk6p5yHmR3H2AtB2cCBQFxbius2lG73Pew&svctype=4&tempid=h5_group_info) · [免责声明 Disclaimer](#disclaimer)
 
 </div>
 
@@ -47,6 +47,8 @@ UnlockLab 是面向小米与红米设备的 Bootloader 一键解锁工具，分�
 
 ---
 
+<a id="download"></a>
+
 ## 下载 · Download
 
 | 版本 Edition | 适用芯片 Chipset | 大小 Size | 状态 Status |
@@ -76,6 +78,8 @@ UnlockLab 是面向小米与红米设备的 Bootloader 一键解锁工具，分�
 - 刷写前自动备份原厂 ABL，便于必要时恢复
 
 ---
+
+<a id="supported-devices"></a>
 
 ## 支持机型 · Supported Devices
 
@@ -133,6 +137,8 @@ UnlockLab 是面向小米与红米设备的 Bootloader 一键解锁工具，分�
 - 若设备无法进入 Fastboot，本工具无法处理，需要使用电脑救砖。
 
 ---
+
+<a id="disclaimer"></a>
 
 ## 免责声明 · Disclaimer
 
